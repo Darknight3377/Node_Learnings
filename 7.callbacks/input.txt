@@ -1,0 +1,3 @@
+//callbacks - a fn passed as args to other functions
+// defer execution of a code until after an async operation is completed
+//pyramid of hell.. callback hell
